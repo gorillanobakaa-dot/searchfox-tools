@@ -1,5 +1,16 @@
 # searchfox_tools — Firefox source intelligence on someone else's compute
 
+<!-- WHO-THIS-IS-FOR: managed block, do not edit by hand -->
+
+**Search 30 million lines of Firefox source on Mozilla's compute instead of your own.**
+
+Built for the people every other tool prices out: kids with no credit
+card, 15-year-old laptops, data sold by the megabyte. Free forever, by
+design, not as a trial.
+Why, with the numbers: [PHILOSOPHY.md](https://github.com/gorillanobakaa-dot/Gorilla.Opencode/blob/main/PHILOSOPHY.md)
+
+<!-- /WHO-THIS-IS-FOR -->
+
 **`fx searchfox <cmd>`** — query [searchfox.org](https://searchfox.org), Mozilla's semantic
 index of Firefox's ~30 million lines of source, and get structured answers back. The heavy
 lifting — cross-references, symbol graphs, "who uses this" — runs on **Mozilla's servers, not
